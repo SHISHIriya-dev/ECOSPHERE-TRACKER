@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Eco-Sphere Tracker | SDGs 13, 14 & 15</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="logo">🌍 Eco-Sphere Tracker</div>
+    <ul class="nav-links">
+      <li><a href="#info">Information & Data</a></li>
+      <li><a href="#solutions">Solutions</a></li>
+      <li><a href="#game">Eco-Sorter Game</a></li>
+      <li><a href="#reflections">Reflections</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <span class="hero-tag">2030 Agenda for Sustainable Development</span>
+      <h1>Protecting Our Shared Planet</h1>
+      <p>Exploring the urgent realities, actionable solutions, and personal commitments connecting <strong>Climate Action (SDG 13)</strong>, <strong>Life Below Water (SDG 14)</strong>, and <strong>Life on Land (SDG 15)</strong>.</p>
+      <div class="hero-btns">
+        <a href="#info" class="btn-primary">Explore Verified Data</a>
+        <a href="#game" class="btn-secondary">Play Eco-Sorter</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section 1: Accurate & Relevant Information -->
+  <section id="info" class="container">
+    <h2>Accurate & Relevant Information</h2>
+    <p class="section-subtitle">Select an ecosystem below to examine core goals, targets, and current global realities.</p>
+
+    <div class="tabs">
+      <button class="tab-btn active" onclick="openTab(event, 'sdg13')">SDG 13: Climate Action</button>
+      <button class="tab-btn" onclick="openTab(event, 'sdg14')">SDG 14: Life Below Water</button>
+      <button class="tab-btn" onclick="openTab(event, 'sdg15')">SDG 15: Life on Land</button>
+    </div>
+
+    <!-- SDG 13 Content -->
+    <div id="sdg13" class="tab-content active">
+      <div class="sdg-header sdg13-border">
+        <span class="badge sdg13-bg">SDG 13</span>
+        <h3>Climate Action</h3>
+        <p>Established in 2015 as part of the 2030 Agenda, SDG 13 is the United Nations' call to <em>"take urgent action to combat climate change and its impacts"</em> by reducing greenhouse gas emissions, building resilience to extreme weather, and supporting vulnerable nations.</p>
+      </div>
+
+      <h4 class="sub-heading">The Current Global State</h4>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <span class="stat-number">1.43°C</span>
+          <p><strong>Rising Temperatures:</strong> Global temperatures reached 1.43°C above pre-industrial levels in 2025, making 2023–2025 the three warmest years on record.</p>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">123M</span>
+          <p><strong>Disaster Impact:</strong> While early warning systems cut disaster death rates by 65% over the past decade, people directly affected by climate disasters more than doubled—averaging 123 million annually.</p>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">2.7°C</span>
+          <p><strong>Policy Gaps:</strong> Over 140 countries have national disaster risk reduction strategies, yet current emission pledges still put the world on track for ~2.7°C of warming by 2100 rather than the 1.5°C Paris Agreement limit.</p>
+        </div>
+      </div>
+
+      <h4 class="sub-heading">Core Targets of SDG 13</h4>
+      <ul class="styled-list">
+        <li><strong>13.1 — Strengthen Resilience:</strong> Build adaptive capacity to climate-related hazards and natural disasters in all countries.</li>
+        <li><strong>13.2 — Integrate Climate Policy:</strong> Embed climate change measures into national policies, strategies, and planning.</li>
+        <li><strong>13.3 — Build Knowledge & Capacity:</strong> Improve education, awareness, and institutional capacity on climate mitigation, adaptation, impact reduction, and early warning systems.</li>
+        <li><strong>13.a — Mobilize Climate Finance:</strong> Fulfill commitments by developed countries to fund developing nations' climate needs—originally set at $100 billion annually through 2025, and updated at COP29 to at least $300 billion per year (within a broader $1.3 trillion target) by 2035.</li>
+        <li><strong>13.b — Support Vulnerable Regions:</strong> Promote effective climate planning and management in Least Developed Countries (LDCs) and Small Island Developing States (SIDS), focusing on women, youth, and marginalized communities.</li>
+      </ul>
+    </div>
+
+    <!-- SDG 14 Content -->
+    <div id="sdg14" class="tab-content">
+      <div class="sdg-header sdg14-border">
+        <span class="badge sdg14-bg">SDG 14</span>
+        <h3>Life Below Water</h3>
+        <p>SDG 14 aims to conserve and sustainably use our oceans, seas, and marine resources—protecting marine life, reducing ocean pollution, and preventing overfishing.</p>
+      </div>
+
+      <h4 class="sub-heading">Why Our Oceans Matter & Current Threats</h4>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <span class="stat-number">70%–75%</span>
+          <p><strong>Earth's Life Support System:</strong> Oceans cover 70% to three-quarters of Earth's surface, providing food, medicine, storm protection, and climate regulation.</p>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">17M Tons</span>
+          <p><strong>Marine Pollution Crisis:</strong> According to the UN, marine pollution reached 17 million tons in 2021—a figure projected to double by 2040 if left unchecked.</p>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">44%</span>
+          <p><strong>Coral Reef Extinction Risk:</strong> Up from one-third in 2008, 44% of warm-water reef-building corals faced high extinction risk by 2025 due to ocean warming and acidification.</p>
+        </div>
+      </div>
+
+      <h4 class="sub-heading">Key Ocean Indicators & Functions</h4>
+      <ul class="styled-list">
+        <li><strong>Planet's Greatest Carbon Sink:</strong> Oceans absorb excessive heat and human-made carbon dioxide emissions, buffering global warming at the cost of marine chemistry.</li>
+        <li><strong>Monitoring Ocean Health:</strong> To track progress toward SDG 14 (such as in the EU context), key scientific indicators focus on <em>ocean acidification</em>, <em>eutrophication</em> (nutrient pollution), and <em>bathing water quality</em>.</li>
+      </ul>
+    </div>
+
+    <!-- SDG 15 Content -->
+    <div id="sdg15" class="tab-content">
+      <div class="sdg-header sdg15-border">
+        <span class="badge sdg15-bg">SDG 15</span>
+        <h3>Life on Land</h3>
+        <p>Created in 2015, SDG 15 focuses on protecting, restoring, and promoting the sustainable use of terrestrial ecosystems—combating desertification, halting land degradation, and stopping biodiversity loss by 2030.</p>
+      </div>
+
+      <h4 class="sub-heading">Terrestrial Ecosystems by the Numbers</h4>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <span class="stat-number">30.7%</span>
+          <p><strong>Forest Coverage:</strong> According to the SDG Academy, forests cover 30.7% of Earth's surface, providing vital food, shelter, and climate regulation—yet only ~20% sit within legally protected areas.</p>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">41M Hectares</span>
+          <p><strong>Ongoing Deforestation:</strong> Around 13 million hectares of forest are lost every year, with global forest areas shrinking by approximately 41 million hectares since 2015.</p>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">3.6B Hectares</span>
+          <p><strong>Desertification Crisis:</strong> Human activities and climate change have caused the desertification of 3.6 billion hectares of land, threatening ecosystems and human livelihoods.</p>
+        </div>
+      </div>
+
+      <h4 class="sub-heading">Core Focus Areas by 2030</h4>
+      <ul class="styled-list">
+        <li><strong>Sustainable Forest Management:</strong> Halt deforestation, restore degraded forests, and expand legally protected conservation zones.</li>
+        <li><strong>Combat Desertification:</strong> Restore damaged land and soil affected by drought, floods, and unsustainable land use.</li>
+        <li><strong>Protect Biodiversity & Habitats:</strong> Prevent species extinction, protect mountain ecosystems, control invasive species, and ensure fair sharing of genetic resources.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Section 2: Possible Actions & Solutions -->
+  <section id="solutions" class="container alt-bg">
+    <h2>Possible Actions & Solutions</h2>
+    <p class="section-subtitle">Explore concrete solutions across policy, industry, schools, and daily individual habits.</p>
+
+    <div class="filter-buttons">
+      <button class="filter-btn active" onclick="filterSolutions(event, 'all')">All Solutions</button>
+      <button class="filter-btn" onclick="filterSolutions(event, '13')">SDG 13: Climate</button>
+      <button class="filter-btn" onclick="filterSolutions(event, '14')">SDG 14: Water</button>
+      <button class="filter-btn" onclick="filterSolutions(event, '15')">SDG 15: Land</button>
+    </div>
+
+    <div class="solutions-grid">
+      <!-- SDG 13 Solutions -->
+      <div class="solution-card" data-sdg="13">
+        <span class="badge sdg13-bg">SDG 13 • Governments & Policy</span>
+        <h4>Systemic Policy & Infrastructure</h4>
+        <ul>
+          <li><strong>Phase out fossil fuels:</strong> Transition power grids to solar, wind, and hydro while ending fossil fuel subsidies.</li>
+          <li><strong>Enforce climate laws:</strong> Implement carbon pricing, strict emissions caps, and single-use plastic bans.</li>
+          <li><strong>Upgrade infrastructure:</strong> Build flood defenses, climate-resilient roads, and multi-hazard early warning systems.</li>
+        </ul>
+      </div>
+
+      <div class="solution-card" data-sdg="13">
+        <span class="badge sdg13-bg">SDG 13 • Business & Industries</span>
+        <h4>Corporate Decarbonization</h4>
+        <ul>
+          <li><strong>Decarbonize supply chains:</strong> Switch manufacturing and logistics to clean energy and circular models.</li>
+          <li><strong>Adopt green tech:</strong> Invest in energy-efficient automation, sustainable materials, and carbon-capture innovations.</li>
+          <li><strong>Transparent reporting:</strong> Measure and publicly disclose annual greenhouse gas footprints.</li>
+        </ul>
+      </div>
+
+      <div class="solution-card" data-sdg="13">
+        <span class="badge sdg13-bg">SDG 13 • Schools & Individuals</span>
+        <h4>Community Resilience & Daily Habits</h4>
+        <ul>
+          <li><strong>Local adaptation:</strong> Restore mangroves, wetlands, and urban tree canopies; integrate disaster preparedness in schools.</li>
+          <li><strong>Cut energy use:</strong> Unplug idle electronics, switch to LED lights, and walk, bike, or use public transit.</li>
+          <li><strong>Shift consumption:</strong> Reduce food waste, eat more plant-based meals, and advocate for local green policies.</li>
+        </ul>
+      </div>
+
+      <!-- SDG 14 Solutions -->
+      <div class="solution-card" data-sdg="14">
+        <span class="badge sdg14-bg">SDG 14 • Daily Habits</span>
+        <h4>Eliminate Single-Use Plastics</h4>
+        <ul>
+          <li><strong>Switch to reusables:</strong> Carry reusable bags, tumblers, metal utensils, and lunchboxes instead of disposable plastics.</li>
+          <li><strong>Responsible waste disposal:</strong> Practice strict waste management so trash never enters rivers, drains, or oceans.</li>
+        </ul>
+      </div>
+
+      <div class="solution-card" data-sdg="14">
+        <span class="badge sdg14-bg">SDG 14 • Community & Advocacy</span>
+        <h4>Coastal Cleanups & Education</h4>
+        <ul>
+          <li><strong>Join cleanups:</strong> Encourage fellow students and neighbors to participate in river, beach, and coastal cleanup drives.</li>
+          <li><strong>Spread awareness:</strong> Run campaigns highlighting how plastic pollution harms marine life and stay informed on ocean conservation.</li>
+        </ul>
+      </div>
+
+      <div class="solution-card" data-sdg="14">
+        <span class="badge sdg14-bg">SDG 14 • Sustainable Consumption</span>
+        <h4>Support Local & Sustainable Fisheries</h4>
+        <ul>
+          <li><strong>Buy locally & sustainably:</strong> Purchase locally produced, sustainably sourced fish to support small-scale fishing communities and prevent overfishing.</li>
+          <li><strong>Mindful purchasing:</strong> Choose eco-friendly household products free of harmful marine pollutants.</li>
+        </ul>
+      </div>
+
+      <!-- SDG 15 Solutions -->
+      <div class="solution-card" data-sdg="15">
+        <span class="badge sdg15-bg">SDG 15 • Conservation & Restoration</span>
+        <h4>Reforestation & Habitat Protection</h4>
+        <ul>
+          <li><strong>Restore ecosystems:</strong> Plant native trees in degraded areas and protect forests, wetlands, and mountains.</li>
+          <li><strong>Protect biodiversity:</strong> Preserve natural habitats, control invasive species, and embed biodiversity into development plans.</li>
+        </ul>
+      </div>
+
+      <div class="solution-card" data-sdg="15">
+        <span class="badge sdg15-bg">SDG 15 • Sustainable Living</span>
+        <h4>Zero-Waste & Composting</h4>
+        <ul>
+          <li><strong>Reduce & recycle:</strong> Minimize paper, glass, plastic, and metal waste through consistent reuse and recycling.</li>
+          <li><strong>Compost food waste:</strong> Turn organic kitchen scraps into nutrient-rich soil while cutting landfill methane emissions.</li>
+        </ul>
+      </div>
+
+      <div class="solution-card" data-sdg="15">
+        <span class="badge sdg15-bg">SDG 15 • Community & Ecotourism</span>
+        <h4>Ethical Stewardship & Volunteering</h4>
+        <ul>
+          <li><strong>Ethical ecotourism:</strong> Respect wildlife by supporting responsible tourism that leaves natural habitats undisturbed.</li>
+          <li><strong>Volunteer locally:</strong> Join community conservation programs and clean-up drives to protect local green spaces.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Interactive Mini-Game -->
+  <section id="game" class="container">
+    <h2>🎮 Eco-Sorter: Triad Rescue</h2>
+    <p class="section-subtitle">Put your knowledge to the test! Match each fact, target, or action to SDG 13, 14, or 15 in 30 seconds.</p>
+
+    <div class="game-box">
+      <div class="game-stats">
+        <span>Score: <strong id="score">0</strong></span>
+        <span>Time Left: <strong id="timer">30</strong>s</span>
+      </div>
+
+      <div class="prompt-card" id="prompt-card">Press "Start Game" to begin!</div>
+
+      <div class="game-buttons">
+        <button class="sdg13-bg" onclick="checkAnswer(13)">SDG 13: Climate</button>
+        <button class="sdg14-bg" onclick="checkAnswer(14)">SDG 14: Water</button>
+        <button class="sdg15-bg" onclick="checkAnswer(15)">SDG 15: Land</button>
+      </div>
+
+      <p class="feedback" id="feedback">Match the issue, statistic, or solution to its goal.</p>
+      <button id="start-btn" class="btn-primary" onclick="startGame()">Start Game</button>
+    </div>
+  </section>
+
+  <!-- Section 4: Reflections & Community Pledge Board -->
+  <section id="reflections" class="container alt-bg">
+    <h2>Reflections & Personal Takeaways</h2>
+    <p class="section-subtitle">Synthesizing what these three Sustainable Development Goals mean for our communities and future.</p>
+
+    <!-- Featured Reflections from Your Research -->
+    <div class="featured-reflections">
+      <article class="reflection-card sdg13-border">
+        <span class="badge sdg13-bg">Reflection • SDG 13 (Climate Action)</span>
+        <p>"Learning the role of SDG 13 made me realize how real and urgent climate change actually is, rather than just something we see and hear about in the news. Seeing how global temperatures and extreme weather affect millions of people every year makes me feel both concerned and motivated to pay closer attention to my own surroundings. Living in a place where typhoons and sudden weather changes are common, it hits closer to home knowing how important disaster preparedness and resilience really are for communities like mine."</p>
+        <p>"It also made me reflect on my own daily habits and how easy it is to overlook small things like wasting electricity, using disposable plastics, or throwing away food. Even though I am just one person and cannot change global policies overnight, I now see that my everyday choices still matter and can inspire the people around me to care more too. Moving forward, I want to be more mindful of what I consume and take simple, consistent steps to help protect the environment."</p>
+      </article>
+
+      <article class="reflection-card sdg14-border">
+        <span class="badge sdg14-bg">Reflection • SDG 14 (Life Below Water)</span>
+        <p>"SDG 14 has taught me that the oceans are important not just for marine life, but for us as well. They are a source of natural resources that we all rely on, and yet we continue to damage them. We can already make a difference in our day-to-day lives through things as simple as using less plastic—bringing reusable bags when we shop, using metal utensils, and carrying a tumbler—disposing of waste properly, taking part in coastal and underwater cleanups, and encouraging others to join. Lastly, we all need to be more responsible and take accountability for our own actions, as protecting the oceans is, in essence, protecting our own future."</p>
+      </article>
+
+      <article class="reflection-card sdg15-border">
+        <span class="badge sdg15-bg">Reflection • SDG 15 (Life on Land)</span>
+        <p>"This SDG helped me learn and appreciate the importance of protecting and restoring land ecosystems and the different species that inhabit them. The land and forests provide us with the essentials we need for everyday life such as food and water, so it is our responsibility to preserve them. I learned that one careless action, such as destroying natural habitats and cutting trees, can result in greater consequences that will eventually affect us and the environment. Through simple actions like planting trees and segregating trash, we can contribute toward a sustainable and healthy future for everyone."</p>
+        <p>"Through this research, I also learned that protecting land ecosystems is still a challenge because forests continue to shrink and many species remain at high risk of extinction. Environmental protection requires continuous effort from governments, communities, and individuals. By being more responsible with natural resources and supporting efforts to protect ecosystems, we can help prevent further damage to the environment."</p>
+      </article>
+    </div>
+
+    <!-- Interactive Visitor Pledge Board -->
+    <div class="pledge-section">
+      <h3>Add Your Own Reflection or Pledge</h3>
+      <form id="reflection-form" class="reflection-form">
+        <input type="text" id="author-name" placeholder="Your Name (or Student / Visitor)" required />
+        <select id="focus-sdg">
+          <option value="All Three SDGs (13, 14 & 15)">Focus: All Three SDGs (13, 14 & 15)</option>
+          <option value="SDG 13: Climate Action">Focus: SDG 13 (Climate Action)</option>
+          <option value="SDG 14: Life Below Water">Focus: SDG 14 (Life Below Water)</option>
+          <option value="SDG 15: Life on Land">Focus: SDG 15 (Life on Land)</option>
+        </select>
+        <textarea id="reflection-text" rows="3" placeholder="Share your thoughts or personal commitment after exploring the site..." required></textarea>
+        <button type="submit" class="btn-primary">Post to Reflection Board</button>
+      </form>
+
+      <div id="reflection-feed" class="reflection-feed"></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>The Eco-Sphere Tracker • Educational Resource on UN SDGs 13, 14 & 15</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
